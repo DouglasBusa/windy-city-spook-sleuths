@@ -3,28 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Windy City Spook Sleuths | [tag line]</title>
-    <meta name="description" content="Windy City Spook Sleuths – Chicago paranormal investigations. [tag line]">
+    <title>Windy City Spook Sleuths | We Investigate • You Decide</title>
+    <meta name="description" content="Windy City Spook Sleuths – Chicago paranormal investigations. We Investigate • You Decide.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg: #0c0e12;
-            --bg-card: #161a20;
+            --bg: #0a0c10;
+            --bg-card: #12161c;
             --accent: #e63946;
             --accent-dark: #c1121f;
-            --accent-blue: #5ba8e0;
-            --accent-blue-dim: #1e3a52;
-            --storm-grey: #8a939e;
-            --storm-grey-light: #c5ccd4;
-            --storm-grey-dark: #3a414b;
-            --text: #f0f2f5;
+            --accent-blue: #00b4d8;
+            --accent-blue-deep: #023e8a;
+            --accent-blue-dim: #1a2a3a;
+            --storm-grey: #8b949e;
+            --storm-grey-light: #d0d5dd;
+            --storm-grey-dark: #2d333b;
+            --text: #f5f7fa;
             --text-muted: #a8b0ba;
-            --border: rgba(230, 57, 70, 0.3);
-            --border-blue: rgba(91, 168, 224, 0.35);
-            --border-grey: rgba(138, 147, 158, 0.4);
-            --silver: #d0d5dc;
+            --border: rgba(230, 57, 70, 0.4);
+            --border-blue: rgba(0, 180, 216, 0.35);
+            --silver: #e0e4ea;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -42,10 +42,10 @@
             top: 0;
             width: 100%;
             z-index: 1000;
-            background: rgba(12, 14, 18, 0.94);
+            background: rgba(10, 12, 16, 0.95);
             backdrop-filter: blur(12px);
             border-bottom: 2px solid var(--accent);
-            box-shadow: 0 0 24px rgba(91, 168, 224, 0.12), 0 1px 0 rgba(138, 147, 158, 0.2);
+            box-shadow: 0 0 20px rgba(0, 180, 216, 0.15);
         }
 
         nav {
@@ -65,7 +65,7 @@
             color: var(--text);
         }
 
-        .logo-text span { color: var(--storm-grey-light); }
+        .logo-text span { color: var(--accent); }
 
         nav ul { display: flex; list-style: none; gap: 2rem; }
 
@@ -84,9 +84,9 @@
         .hero {
             min-height: 100vh;
             background: 
-                radial-gradient(ellipse at 30% 20%, rgba(91, 168, 224, 0.12) 0%, transparent 50%),
-                radial-gradient(ellipse at 70% 80%, rgba(58, 65, 75, 0.35) 0%, transparent 50%),
-                linear-gradient(180deg, #0c0e12 0%, #12151a 100%);
+                radial-gradient(ellipse at 50% 0%, rgba(0, 180, 216, 0.18) 0%, transparent 55%),
+                radial-gradient(ellipse at 20% 80%, rgba(45, 51, 59, 0.4) 0%, transparent 50%),
+                linear-gradient(180deg, #0a0c10 0%, #0f1419 100%);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -95,18 +95,18 @@
             padding: 6rem 2rem 4rem;
         }
 
-        .hero-content { max-width: 700px; }
+        .hero-content { max-width: 720px; }
 
         .hero-logo {
-            max-width: 380px;
+            max-width: 420px;
             width: 100%;
             margin: 0 auto 1.5rem;
-            filter: drop-shadow(0 0 30px rgba(230, 57, 70, 0.4));
+            filter: drop-shadow(0 0 40px rgba(0, 180, 216, 0.25)) drop-shadow(0 0 20px rgba(230, 57, 70, 0.3));
         }
 
         .hero .tagline {
             font-family: 'Oswald', sans-serif;
-            font-size: 1.6rem;
+            font-size: 1.5rem;
             font-weight: 600;
             letter-spacing: 3px;
             color: var(--accent);
@@ -138,8 +138,8 @@
         .btn:hover {
             background: transparent;
             color: var(--storm-grey-light);
-            border-color: var(--storm-grey);
-            box-shadow: 0 0 20px rgba(91, 168, 224, 0.35);
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 20px rgba(0, 180, 216, 0.4);
         }
 
         section {
@@ -160,7 +160,7 @@
         h2::after {
             content: '';
             display: block;
-            width: 80px;
+            width: 90px;
             height: 3px;
             background: linear-gradient(90deg, var(--accent), var(--accent-blue), var(--storm-grey));
             margin: 1rem auto 0;
@@ -192,10 +192,10 @@
         }
 
         .about-logos img {
-            max-width: 280px;
+            max-width: 320px;
             width: 100%;
             border-radius: 8px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.7);
         }
 
         .services-grid {
@@ -215,7 +215,7 @@
 
         .card:hover {
             transform: translateY(-6px);
-            box-shadow: 0 10px 30px rgba(91, 168, 224, 0.18);
+            box-shadow: 0 10px 30px rgba(0, 180, 216, 0.2);
             border-left-color: var(--accent-blue);
             border-color: var(--storm-grey);
         }
@@ -288,6 +288,7 @@
             font-family: 'Oswald', sans-serif;
             letter-spacing: 2px;
             margin-bottom: 0.5rem;
+            text-transform: uppercase;
         }
 
         @media (max-width: 768px) {
@@ -313,8 +314,8 @@
 
     <section class="hero">
         <div class="hero-content">
-            <img src="https://via.placeholder.com/380x380/0a0a0a/e63946?text=WCSS+Logo" alt="Windy City Spook Sleuths Logo" class="hero-logo">
-            <p class="tagline">[tag line]</p>
+            <img src="https://via.placeholder.com/420x420/0a0c10/e63946?text=WCSS+Logo" alt="Windy City Spook Sleuths Logo" class="hero-logo">
+            <p class="tagline">We Investigate • You Decide</p>
             <p class="sub">Chicago’s evidence-based paranormal investigation team</p>
             <a href="#contact" class="btn">Request an Investigation</a>
         </div>
@@ -327,10 +328,10 @@
             <div class="about-text">
                 <p><strong>Windy City Spook Sleuths</strong> is a Chicago-based paranormal investigation team that approaches the unexplained with rigor, respect, and an open mind.</p>
                 <p>We document activity using modern equipment, historical research, and methodical fieldwork. From residual energy in historic buildings to active cases in private homes, we gather the evidence and present it clearly.</p>
-                <p>Our motto is simple: <strong>[tag line]</strong> No hype. No guarantees. Just thorough investigation and the facts as we find them.</p>
+                <p>Our motto is simple: <strong>We Investigate • You Decide</strong>. No hype. No guarantees. Just thorough investigation and the facts as we find them.</p>
             </div>
             <div class="about-logos">
-                <img src="https://via.placeholder.com/280x280/0a0a0a/e63946?text=Ghost+Logo" alt="Spook Sleuths Ghost Logo">
+                <img src="https://via.placeholder.com/320x320/0a0c10/00b4d8?text=Ghost+Logo" alt="Spook Sleuths Logo">
             </div>
         </div>
     </section>
@@ -363,13 +364,13 @@
         <p class="section-subtitle">A look at past investigations around the Windy City.</p>
         <div class="invest-grid">
             <div class="invest-card">
-                <div class="invest-card-content" style="min-height: 180px; display: flex; flex-direction: column; justify-content: center; border-left: 3px solid #5ba8e0;">
+                <div class="invest-card-content" style="min-height: 180px; display: flex; flex-direction: column; justify-content: center; border-left: 3px solid var(--accent-blue);">
                     <h3>Case Placeholder 1</h3>
                     <p>Location / investigation title to be added. Description of findings or activity goes here.</p>
                 </div>
             </div>
             <div class="invest-card">
-                <div class="invest-card-content" style="min-height: 180px; display: flex; flex-direction: column; justify-content: center; border-left: 3px solid #5ba8e0;">
+                <div class="invest-card-content" style="min-height: 180px; display: flex; flex-direction: column; justify-content: center; border-left: 3px solid var(--accent-blue);">
                     <h3>Case Placeholder 2</h3>
                     <p>Second investigation slot. Add case name, location, and a short summary of results when ready.</p>
                 </div>
@@ -390,7 +391,7 @@
     </section>
 
     <footer>
-        <p class="tagline">[tag line]</p>
+        <p class="tagline">We Investigate • You Decide</p>
         <p>© 2026 Windy City Spook Sleuths • Chicago, Illinois</p>
     </footer>
 
